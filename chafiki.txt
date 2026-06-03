@@ -1,0 +1,29 @@
+Agentic Browsing
+These checks ensure high-quality, browsable websites for AI agents and validate the correctness of WebMCP integrations. This category is still under development and subject to change.
+Agent Accessibility
+Accessibility tree is not well-formed
+A well-formed accessibility tree helps AI agents to navigate and interact with the page.
+Failed Audits
+Description
+Failing Element
+ARIA hidden element must not be focusable or contain focusable elements
+a
+These audits highlight best practices for improving the accessibility of the website for AI agents.
+WebMCP
+WebMCP tools registered
+Lists the WebMCP tools registered at the time of analysis.Unscored
+Audits validating WebMCP integration.
+Passed audits (1)
+Hide
+Cumulative Layout Shift 0
+Not applicable (3)
+Hide
+WebMCP form coverage
+WebMCP schemas are valid
+llms.txt follows recommendations
+Captured at Jun 3, 2026, 7:54 PM GMT+1
+Emulated Moto G Power with Lighthouse 13.3.0
+Single page session
+Initial page load
+Slow 4G throttling
+Using Chromium 150.0.0.0 with devtools
